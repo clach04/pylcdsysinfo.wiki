@@ -5,10 +5,12 @@ If shows up as:
 
     Bus 004 Device 002: ID 16c0:05dc VOTI shared ID for use with libusb
 
+
+Project page for Windows C# driver and app code, http://code.google.com/p/lcdsysinfo-driver/ NOTE downloads only (hg repo is empty as of 2013-06-01).
+
 Chinese notes (and Windows C# sourcecode/software) http://mkchai.blogspot.com/ - he offers access to the firmware (source code?).
 
 Translated extract from http://mkchai.blogspot.com/
 
 > The LCD is divided into six rows, each row is 320x40pixel. Therefore be able to clearly show the 36x36's icon. Text can be displayed about 25 letters. In the process of writing, try to control the LCD instruction onto C #, in order to reduce the amount of the MCU. For example, if the CPU usage is more than 50%, the font will become yellow as a reminder, contrasting work is completed in C #, and then issue commands to the yellow font MCU.
 
-Project page for C# driver and app code, http://code.google.com/p/lcdsysinfo-driver/ NOTE downloads only (hg repo is empty as of 2013-06-01).
