@@ -1,6 +1,9 @@
 Notes and references for 
 [Coldtears LCD usb 320x240 display](http://coldtearselectronics.wikispaces.com/USB+LCD+-+LCD+System+info).
 
+If shows up as:
+
+    Bus 004 Device 002: ID 16c0:05dc VOTI shared ID for use with libusb
 
 Chinese notes (and Windows C# sourcecode/software) http://mkchai.blogspot.com/ - he offers access to the firmware (source code?).
 
