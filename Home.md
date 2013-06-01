@@ -1,5 +1,6 @@
 Notes and references for 
-[Coldtears LCD usb 320x240 display](http://coldtearselectronics.wikispaces.com/USB+LCD+-+LCD+System+info).
+[Coldtears Electronics
+LCD usb 320x240 display](http://coldtearselectronics.wikispaces.com/USB+LCD+-+LCD+System+info).
 
 If shows up as:
 
