@@ -6,7 +6,7 @@ If shows up as:
 
     Bus 004 Device 002: ID 16c0:05dc VOTI shared ID for use with libusb
 
-This is an RGB666  fully display, the API uses RGB565 though.
+This is an RGB666 color display, the API uses RGB565 though. It also has a small led on the back that lights when data is sent to the device (this debug led can be difficult to see in daylight).
 
 The text api offers a 6x26 character display.
 
