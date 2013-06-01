@@ -5,6 +5,13 @@ If shows up as:
 
     Bus 004 Device 002: ID 16c0:05dc VOTI shared ID for use with libusb
 
+This is an RGB666  fully display, the API uses RGB565 though.
+
+The text api offers a 6x26 character display.
+
+The processor on board isn't very fast and so (320x240*16bpp) image transfers take about 40 secs. Images are transfered to internal flash, so images only need to be transferred once but this does mean if you are used to dumb displays you can not do smooth animation with full screen refreshes. However you can make api calls to render text (unlike dumb displays where this was your problem) easily.
+
+It looks like the text rendering api may be limited to 7 bit ASCII.
 
 Project page for Windows C# driver and app code, http://code.google.com/p/lcdsysinfo-driver/ NOTE downloads only (hg repo is empty as of 2013-06-01).
 
