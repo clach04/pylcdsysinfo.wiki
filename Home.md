@@ -8,6 +8,8 @@ If shows up as:
 
 Project page for Windows C# driver and app code, http://code.google.com/p/lcdsysinfo-driver/ NOTE downloads only (hg repo is empty as of 2013-06-01).
 
+Python driver, https://github.com/dangardner/pylcdsysinfo
+
 Chinese notes (and Windows C# sourcecode/software) http://mkchai.blogspot.com/ - he offers access to the firmware (source code?).
 
 Translated extract from http://mkchai.blogspot.com/
