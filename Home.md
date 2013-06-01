@@ -1,4 +1,6 @@
-Notes and references for Coldtears LCD usb 320x240 display.
+Notes and references for 
+[Coldtears LCD usb 320x240 display](http://coldtearselectronics.wikispaces.com/USB+LCD+-+LCD+System+info).
+
 
 Chinese notes (and Windows C# sourcecode/software) http://mkchai.blogspot.com/ - he offers access to the firmware (source code?).
 
