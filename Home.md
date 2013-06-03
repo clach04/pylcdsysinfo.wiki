@@ -26,3 +26,7 @@ Translated extract from http://mkchai.blogspot.com/
 
 > The LCD is divided into six rows, each row is 320x40pixel. Therefore be able to clearly show the 36x36's icon. Text can be displayed about 25 letters. In the process of writing, try to control the LCD instruction onto C #, in order to reduce the amount of the MCU. For example, if the CPU usage is more than 50%, the font will become yellow as a reminder, contrasting work is completed in C #, and then issue commands to the yellow font MCU.
 
+## Sample tools/scripts
+
+   * Simple (text) clock/status https://bitbucket.org/clach04/coldtears_clock
+   * http://kontroller.blogspot.com/2013/04/raspberry-pi-weather-station.html
