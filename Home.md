@@ -10,7 +10,7 @@ This is an RGB666 color display, the API uses RGB565 though. It also has a small
 
 The text api offers a 6x26 character display.
 
-[wiki/WireProtocolAPI](WireProtocolAPI) WireProtocolAPI
+[WireProtocolAPI](wiki/WireProtocolAPI)
 
 The processor on board isn't very fast and so (320x240*16bpp) image transfers take about 40 secs. Images are transfered to internal flash, so images only need to be transferred once but this does mean if you are used to [dumb displays](http://code.google.com/p/dava33display/) you can not do smooth animation with full screen refreshes. However you can make api calls to render text (unlike dumb displays where this was your problem) easily. Full screen image changes are visible, It isn't clear if this is a feature of the image transition (or a speed issue).
 
