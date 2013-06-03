@@ -8,7 +8,7 @@ If shows up as:
 
 This is an RGB666 color display, the API uses RGB565 though. It also has a small led on the back that lights when data is sent to the device (this debug led can be difficult to see in daylight).
 
-The text api offers a 6x26 character display.
+The text api offers a 6x26 character display. This size is very suitable for desktop usage but is a little small for use in a lounge/TV PC.
 
 [WireProtocolAPI](wiki/WireProtocolAPI)
 
