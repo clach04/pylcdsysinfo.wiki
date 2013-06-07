@@ -1,5 +1,7 @@
 Original notes from Stephan Sokolow.
 
+The canonical source for the usb api is the C# code in code.google.com/p/lcdsysinfo-driver/downloads/detail?name=LCDlibrary.zip which also includes some English code comments. It is more complete than the python library.
+
 The wire protocol isn't complicated. It's basically just bare USB control messages with the odd bit of extra framing here and there when the device needs to take more than can be conveyed by one string and two integer fields in the raw.
 
 Claim interface 0 on the appropriate USB device and then just send simple USB control messages. (I assume, so the device doesn't have to waste scarce processing cycles decoding a custom wire protocol)
