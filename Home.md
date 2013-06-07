@@ -17,6 +17,8 @@ It looks like the text rendering api may be limited to 7 bit ASCII.
 
 As of 2013-06-06 the latest firmware version is 1.03 which is installed in LCDsysinfo device version 1.05. NOTE some of the api docs mention "Requires firmware >=1.04" but this appears to be a doc bug, the 1.04 version is the LCDsysinfo device version.
 
+Firmware upgrades require the device to be shipped back to the manufacturer, in theory an AVR ATmega32A usb programmer could be used to change the firmware.
+
 Project page for Windows C# driver and app code, http://code.google.com/p/lcdsysinfo-driver/ NOTE downloads only (hg repo is empty as of 2013-06-01).
 
 Python driver, https://github.com/dangardner/pylcdsysinfo
